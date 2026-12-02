@@ -7,6 +7,6 @@
     width: 90%;
     padding: 20px;
     border: 2px;
-    box-sizing: content-box;
+    box-sizing: border-box;
     background-color: rgb(0, 191, 255);
 }

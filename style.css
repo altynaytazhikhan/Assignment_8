@@ -4,9 +4,9 @@
 }
 
 .card {
-    width: 90%;
+    width: 100%;
     padding: 20px;
-    border: 2px;
+    border: 2px solid black;
     box-sizing: border-box;
     background-color: rgb(0, 191, 255);
 }
